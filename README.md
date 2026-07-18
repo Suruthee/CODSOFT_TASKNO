@@ -1,6 +1,6 @@
 # CodeSoft Data Analytics Internship
 
-## Task 1: Data Cleaning and Preprocessing
+## 📌 Task 1: Data Cleaning and Preprocessing
 
 This project performs data cleaning and preprocessing on the Titanic dataset using Python and Pandas.
 
